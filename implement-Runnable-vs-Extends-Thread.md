@@ -1,3 +1,5 @@
+https://stackoverflow.com/questions/541487/implements-runnable-vs-extends-thread
+
 Well so many good Answers, i want to add more on this. This will help to understand Extending v/s Implementing Thread.
 Extends binds two class files very closely and can cause some pretty hard to deal with code.
 
