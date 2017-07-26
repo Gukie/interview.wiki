@@ -5,7 +5,7 @@
 2. JDK 跟 JRE 有什么区别
    可以没有 JDK，就执行一个jar包吗？
 
-refer: https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre
+  refer: https://stackoverflow.com/questions/1906445/what-is-the-difference-between-jdk-and-jre
 
 
 
@@ -13,3 +13,6 @@ refer: https://stackoverflow.com/questions/1906445/what-is-the-difference-betwee
   限制的话，可以通过 Linux的句柄数来查看到
 
 4. Runnable 跟 extends Thread 有什么不同？
+
+5. 用什么命令可以查看Java的对的状况
+   refer: https://my.oschina.net/zimingforever/blog/181206
