@@ -31,6 +31,9 @@ B-Tree中的"阶"
 - 最后边的子节点的值，会大于 a2
 
 ***
+refer: 
+http://blog.csdn.net/u010330043/article/details/51306340
+
 B+Tree
 
 1. 有n个子节点的节点，含有n个key (B-Tree 是，n-1)
