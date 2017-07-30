@@ -1,7 +1,8 @@
 refer: 
 
 - 1. https://my.oschina.net/u/728887/blog/148119
-- 2. http://blog.codinglabs.org/articles/theory-of-mysql-index.html
+- 2. MySQL 索引详解 http://blog.codinglabs.org/articles/theory-of-mysql-index.html
+- 3. B-Tree/B+Tree的详解： http://blog.csdn.net/v_july_v/article/details/6530142
 
 ***
 
