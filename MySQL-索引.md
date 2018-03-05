@@ -5,16 +5,40 @@ refer:
 - 2. MySQL 索引详解 http://blog.codinglabs.org/articles/theory-of-mysql-index.html
 - 3. B-Tree/B+Tree的详解： http://blog.csdn.net/v_july_v/article/details/6530142
 
+---
+## MySQL 索引
+
+### Basic
+索引是一种数据结构，以文件的形式存储着
+- 它有一个一个的节点组成. 每一个节点，会对应磁盘上的一个 页(page)
+- 查询的效率，跟节点的数量有关. 节点越少，查询所用的时间越少
+
+### MYISAM 存储引擎
+- 在MyISAM中，主索引和辅助索引（Secondary key）在结构上没有任何区别，只是主索引要求key是唯一的，而辅助索引的key可以重复
+- MyISAM索引文件和数据文件是分离的，索引文件仅保存数据记录的地址
+
+### InnoDB 存储引擎
+- InnoDB要求table都有主键，如果没有，会创建一个隐式的主键
+
+### MYISAM索引 vs InnoDB索引
+- MyISAM：主键跟辅助索引，结构是一样的
+- InnoDB: 辅助索引，存的是主索引的地址, 所以不宜使用 过长的字段作为主键, 否则辅助索引会变得很长，索引的节点会增多
+ 
+### tips
+- 数学计算，会让索引失效
+- 建议使用自增的数字作为主键. 
+> 因为这样在插入的时候，数据项就会在已有的基础上进行添加，否则有可能在已有的数据项中间插入，从而会引起裂变
 
 
-***
+---
+## B-Tree
 
-refer: 
+### refer: 
 - http://darrenzhu.iteye.com/blog/2050087
 - https://en.wikipedia.org/wiki/B-tree#Terminology
 
 
-B-Tree中的"阶"
+### B-Tree中的"阶"
 阶，指的是，该B-Tree中的节点最多可以包含多少个子节点
 
 一个m阶的B-Tree，会有如下特性
@@ -34,9 +58,11 @@ B-Tree中的"阶"
 - 中间的子节点的值，在 a1 与 a2之间
 - 最后边的子节点的值，会大于 a2
 
-***
-refer: 
-http://blog.csdn.net/u010330043/article/details/51306340
+---
+## B+Tree
+
+### refer: 
+- http://blog.csdn.net/u010330043/article/details/51306340
 
 B+Tree
 
@@ -66,9 +92,6 @@ B+Tree的结构示意图如下：
 2) B+树的查询效率更加稳定 
 　　由于非终结点并不是最终指向文件内容的结点，而只是叶子结点中关键字的索引。所以任何关键字的查找必须走一条从根结点到叶子结点的路。所有关键字查询的路径长度相同，导致每一个数据的查询效率相当。 
 　
-
-
-
 
 
 
